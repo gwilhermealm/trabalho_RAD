@@ -1,0 +1,4 @@
+[01/06/2026 11:47:39] EXCLUSÃO - ID: 10 | Produto Removido: Nostrum Original
+[01/06/2026 11:47:44] EXCLUSÃO - ID: 9 | Produto Removido: Voluptas Original
+[01/06/2026 11:47:49] EXCLUSÃO - ID: 8 | Produto Removido: Ipsa Original
+[01/06/2026 11:47:55] EXCLUSÃO - ID: 7 | Produto Removido: Ipsum Original
